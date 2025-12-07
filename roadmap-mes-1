@@ -1,0 +1,51 @@
+# 📖 Primeiro Mês de estudos
+
+Este repositório registra minha evolução nos estudos de programação, começando do zero.
+
+---
+
+## 📅 Roadmap de 1 mês
+
+### Semana 1 – Começando do zero
+- Instalar Java, IDE e Git  
+- Criar conta no GitHub  
+- Lógica básica: variáveis, operadores, tipos de dados  
+- Exercícios simples: Hello World, somar números, exibir mensagens  
+
+**Mini-projeto:** `primeiros-passos-java`
+
+---
+
+### Semana 2 – Estruturas de controle
+- Condicionais: if, else, switch  
+- Loops: for, while, do-while  
+- Funções/métodos simples  
+- Exercícios práticos  
+
+**Mini-projeto:** `calculadora-java`
+
+---
+
+### Semana 3 – Estruturas de dados iniciais
+- Arrays e listas (ArrayList)  
+- Mapas simples (HashMap)  
+- Exercícios de manipulação de dados  
+
+**Mini-projeto:** `sistema-login-console`
+
+---
+
+### Semana 4 – Consolidando e pequenos projetos
+- Revisão dos conteúdos anteriores  
+- Criar CRUD básico no console (Create, Read, Update, Delete)  
+- Exercícios extras  
+
+**Mini-projeto:** `crud-basico`
+
+---
+
+## 📌 Dicas extras
+- Commit diário no GitHub  
+- Tentar terminar um mini-projeto por semana  
+- Tirar prints ou gravar demonstrações e colocar no portfólio  
+- Priorizar prática diária
